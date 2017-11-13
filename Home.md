@@ -13,6 +13,7 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 ———————————————————代码分割线————————————————
 
 复制上面的代码到VPS服务器里，安装脚本后，以后只需要运行这个快捷命令就可以出现下图的界面进行设置，快捷管理命令为：bash ssr.sh
+
 ![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/9.png)
 
 
@@ -29,6 +30,7 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 接下来是选择协议插件，如下图：
 
 ![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/11.png)
+
 ![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/12.png)
 
 
@@ -53,6 +55,7 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 
 
 根据上图就可以看到自己设置的SSR账号信息，包括IP、端口、密码、加密方式、协议插件、混淆插件。如果之后想修改账号信息，直接输入快捷管理命令：bash ssr.sh 进入管理界面，选择相应的数字来进行一键修改。例如：
+
 ![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/23.png)
 
 
@@ -84,6 +87,7 @@ chmod +x bbr.sh
 如下图提示，按任意键继续部署
 
 ![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/19.png)
+
 ![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/20.png)
 
 
