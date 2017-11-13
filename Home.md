@@ -9,10 +9,11 @@ wget -N --no-check-certificate https://softs.fun/Bash/ssr.sh && chmod +x ssr.sh 
 yum -y install wget
 
 wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/doubi/master/ssr.sh && chmod +x ssr.sh && bash ssr.sh
+
 ———————————————————代码分割线————————————————
 
 复制上面的代码到VPS服务器里，安装脚本后，以后只需要运行这个快捷命令就可以出现下图的界面进行设置，快捷管理命令为：bash ssr.sh
-
+![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/9.png)
 
 
 如上图出现管理界面后，输入数字1来安装SSR服务端。如果输入1后不能进入下一步，那么请退出xshell，重新连接vps服务器，然后输入快捷管理命令bash ssr.sh 再尝试。
@@ -27,8 +28,8 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 
 接下来是选择协议插件，如下图：
 
-
-
+![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/11.png)
+![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/12.png)
 
 
 选择并确认后，会出现上图的界面，提示你是否选择兼容原版，这里的原版指的是SS客户端，可以根据需求进行选择，演示选择n
@@ -43,16 +44,16 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubi/dou
 
 之后代码就正式自动部署了，到下图所示的位置，提示你下载文件，输入：y
 
-
+![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/15.png)
 
 耐心等待一会，出现下面的界面即部署完成：
 
-
+![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/16.png)
 
 
 
 根据上图就可以看到自己设置的SSR账号信息，包括IP、端口、密码、加密方式、协议插件、混淆插件。如果之后想修改账号信息，直接输入快捷管理命令：bash ssr.sh 进入管理界面，选择相应的数字来进行一键修改。例如：
-
+![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/23.png)
 
 
 
@@ -82,8 +83,8 @@ chmod +x bbr.sh
 
 如下图提示，按任意键继续部署
 
-
-
+![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/19.png)
+![](https://raw.githubusercontent.com/Alvin9999/PAC/master/ss/20.png)
 
 
 部署到上图这个位置的时候，等待3～6分钟
